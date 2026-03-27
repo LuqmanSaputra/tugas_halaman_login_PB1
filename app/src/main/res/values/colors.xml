@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- tambahan warna -->
+    <color name="blue">#3B82F6</color>
+    <color name="blue_dark">#2563EB</color>
+    <color name="teks_utama">#0F172A</color>
+    <color name="teks_kedua">#64748B</color>
+    <color name="input_bg">#F8FAFC</color>
+    <color name="input_stroke">#E2E8F0</color>
+    <color name="ripple_effect">#40FFFFFF</color>
+</resources>
