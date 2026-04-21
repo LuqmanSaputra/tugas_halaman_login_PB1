@@ -5,13 +5,14 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@android:color/white"
     tools:context=".MainActivity">
 
     <ImageView
         android:id="@+id/imageView"
         android:layout_width="100dp"
         android:layout_height="100dp"
-        android:layout_marginTop="60dp"
+        android:layout_marginTop="40dp"
         android:scaleType="centerInside"
         android:contentDescription="@string/app_name"
         app:layout_constraintEnd_toEndOf="parent"
@@ -23,95 +24,220 @@
         android:id="@+id/tvTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
+        android:layout_marginTop="20dp"
         android:text="Selamat Datang"
-        android:textColor="@color/white"
+        tools:ignore="HardcodedText"
+        android:textColor="@color/teks_utama"
         android:textSize="28sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/imageView"
-        tools:ignore="HardcodedText" />
+        app:layout_constraintTop_toBottomOf="@id/imageView" />
 
     <TextView
         android:id="@+id/tvSubtitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Silakan masuk ke akun Anda"
+        tools:ignore="HardcodedText"
         android:textColor="@color/teks_kedua"
         android:textSize="14sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvTitle"
-        tools:ignore="HardcodedText" />
+        app:layout_constraintTop_toBottomOf="@id/tvTitle" />
+
+    <LinearLayout
+        android:id="@+id/tabLayout"
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="318dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/tab_background"
+        android:orientation="horizontal"
+        android:padding="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtitle">
+
+        <Button
+            android:id="@+id/btnTabMasuk"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:background="@drawable/rounded_input"
+            android:text="Masuk"
+            tools:ignore="HardcodedText"
+            android:textAllCaps="false"
+            android:textColor="@color/blue_dark"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+
+        <Button
+            android:id="@+id/btnTabDaftar"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:background="@android:color/transparent"
+            android:foreground="?attr/selectableItemBackground"
+            android:text="Daftar"
+            tools:ignore="HardcodedText"
+            android:textAllCaps="false"
+            android:textColor="@color/teks_kedua"
+            app:backgroundTint="@null" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/etFullName"
+        android:layout_width="318dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="24dp"
+        android:autofillHints="name"
+        android:background="@drawable/rounded_input"
+        android:hint="Nama Lengkap"
+        tools:ignore="HardcodedText"
+        android:inputType="textPersonName"
+        android:paddingHorizontal="20dp"
+        android:textColorHint="#455A64"
+        android:textSize="14sp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tabLayout" />
 
     <EditText
         android:id="@+id/etUsername"
         android:layout_width="318dp"
         android:layout_height="50dp"
-        android:layout_marginTop="48dp"
+        android:layout_marginTop="16dp"
         android:background="@drawable/rounded_input"
-        android:hint="Username"
-        android:inputType="text"
+        android:hint="Username / Email"
+        tools:ignore="HardcodedText"
+        android:inputType="textEmailAddress"
+        android:importantForAutofill="no"
         android:paddingHorizontal="20dp"
-        android:textColor="@color/teks_kedua"
-        android:textColorHint="@color/blue_dark"
+        android:textColorHint="#455A64"
         android:textSize="14sp"
-        android:autofillHints="username"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvSubtitle"
-        tools:ignore="HardcodedText" />
+        app:layout_constraintTop_toBottomOf="@id/etFullName" />
 
-    <EditText
-        android:id="@+id/etPassword"
+    <RelativeLayout
+        android:id="@+id/containerPassword"
         android:layout_width="318dp"
         android:layout_height="50dp"
-        android:layout_marginTop="32dp"
+        android:layout_marginTop="16dp"
         android:background="@drawable/rounded_input"
-        android:hint="Password"
-        android:inputType="textPassword"
-        android:autofillHints="password"
-        android:paddingHorizontal="20dp"
-        android:textSize="14sp"
-        android:textColor="@color/teks_kedua"
-        android:textColorHint="@color/blue_dark"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/etUsername"
-        tools:ignore="HardcodedText" />
+        app:layout_constraintTop_toBottomOf="@id/etUsername">
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            android:hint="Password"
+            tools:ignore="HardcodedText"
+            android:importantForAutofill="no"
+            android:inputType="textPassword"
+            android:paddingHorizontal="20dp"
+            android:textColorHint="#455A64"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvShowPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16dp"
+            android:text="LIHAT"
+            tools:ignore="HardcodedText"
+            android:textColor="@color/teks_kedua"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/loginOptions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:layout_constraintEnd_toEndOf="@id/containerPassword"
+        app:layout_constraintStart_toStartOf="@id/containerPassword"
+        app:layout_constraintTop_toBottomOf="@id/containerPassword">
+
+        <CheckBox
+            android:id="@+id/cbRemember"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:text="Ingat saya"
+            tools:ignore="HardcodedText"
+            android:textColor="@color/teks_kedua"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:text="Lupa kata sandi?"
+            tools:ignore="HardcodedText"
+            android:textColor="@color/blue_dark"
+            android:textSize="12sp" />
+    </RelativeLayout>
 
     <Button
         android:id="@+id/btnLogin"
         android:layout_width="318dp"
         android:layout_height="50dp"
-        android:layout_marginTop="48dp"
+        android:layout_marginTop="32dp"
         android:background="@drawable/rounded_button"
         android:text="Masuk Sekarang"
+        tools:ignore="HardcodedText"
         android:textAllCaps="false"
         android:textColor="@android:color/white"
         android:textSize="16sp"
         android:textStyle="bold"
         app:backgroundTint="@null"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/etPassword"
-        tools:ignore="HardcodedText" />
+        app:layout_constraintTop_toBottomOf="@id/loginOptions" />
+
+    <TextView
+        android:id="@+id/tvFooterLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="PROYEK AKADEMIK"
+        tools:ignore="HardcodedText"
+        android:textColor="@color/teks_kedua"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/tvFooter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <TextView
         android:id="@+id/tvFooter"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="16dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/tab_background"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="6dp"
         android:text="Tugas I Pemrograman Mobile I"
-        android:textColor="@color/teks_kedua"
+        tools:ignore="HardcodedText"
+        android:textColor="#475569"
         android:textSize="12sp"
-        android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        tools:ignore="HardcodedText" />
+        app:layout_constraintStart_toStartOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

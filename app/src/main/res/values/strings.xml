@@ -1,3 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">tugas_halaman_login</string>
+    <!--penambahan teks string dari kt-->
+    <string name="title_masuk">Selamat Datang</string>
+    <string name="subtitle_masuk">Silakan masuk ke akun Anda</string>
+    <string name="title_daftar">Buat Akun</string>
+    <string name="subtitle_daftar">Mulai perjalanan Anda bersama kami</string>
+    <string name="btn_masuk_sekarang">Masuk Sekarang</string>
+    <string name="btn_daftar_sekarang">Daftar Sekarang</string>
+    <string name="msg_berhasil_daftar">Pendaftaran Berhasil! Silakan Masuk.</string>
+    <string name="msg_wajib_isi">Semua kolom wajib diisi!</string>
+    <string name="msg_kosong">User/password tidak boleh kosong</string>
+    <string name="msg_salah">Username/Password salah</string>
+    <string name="label_lihat">LIHAT</string>
+    <string name="label_tutup">TUTUP</string>
 </resources>
