@@ -14,4 +14,15 @@
     <string name="msg_salah">Username/Password salah</string>
     <string name="label_lihat">LIHAT</string>
     <string name="label_tutup">TUTUP</string>
+    <!--penambahan teks string dari dashboard activity kt-->
+    <string name="greeting">Halo, %1$s!</string>
+    <!--penambahan teks string untuk lupa password-->
+    <string name="title_reset">Reset Password</string>
+    <string name="hint_username">Masukkan Username</string>
+    <string name="hint_new_pass">Masukkan Password Baru</string>
+    <string name="msg_user_not_found">Username belum terdaftar!</string>
+    <string name="msg_pass_success">Password berhasil diperbarui!</string>
+    <string name="label_cek">Cek</string>
+    <string name="label_simpan">Simpan</string>
+    <string name="label_batal">Batal</string>
 </resources>

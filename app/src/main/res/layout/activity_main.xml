@@ -101,7 +101,7 @@
         tools:ignore="HardcodedText"
         android:inputType="textPersonName"
         android:paddingHorizontal="20dp"
-        android:textColorHint="#455A64"
+        android:textColorHint="@color/teks_hint"
         android:textSize="14sp"
         android:visibility="gone"
         app:layout_constraintEnd_toEndOf="parent"
@@ -119,7 +119,7 @@
         android:inputType="textEmailAddress"
         android:importantForAutofill="no"
         android:paddingHorizontal="20dp"
-        android:textColorHint="#455A64"
+        android:textColorHint="@color/teks_hint"
         android:textSize="14sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -145,7 +145,7 @@
             android:importantForAutofill="no"
             android:inputType="textPassword"
             android:paddingHorizontal="20dp"
-            android:textColorHint="#455A64"
+            android:textColorHint="@color/teks_hint"
             android:textSize="14sp" />
 
         <TextView
@@ -183,14 +183,18 @@
             android:textSize="12sp" />
 
         <TextView
+            android:id="@+id/tvForgotPassword"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_alignParentEnd="true"
             android:layout_centerVertical="true"
-            android:text="Lupa kata sandi?"
-            tools:ignore="HardcodedText"
+            android:clickable="true"
+            android:focusable="true"
+            android:minHeight="48dp"
+            android:gravity="center_vertical"  android:text="Lupa kata sandi?"
             android:textColor="@color/blue_dark"
-            android:textSize="12sp" />
+            android:textSize="12sp"
+            tools:ignore="HardcodedText" />
     </RelativeLayout>
 
     <Button
@@ -215,7 +219,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="4dp"
-        android:text="PROYEK AKADEMIK"
+        android:text="SISTEM MANAGEMENT KOST"
         tools:ignore="HardcodedText"
         android:textColor="@color/teks_kedua"
         android:textSize="12sp"
@@ -232,9 +236,9 @@
         android:background="@drawable/tab_background"
         android:paddingHorizontal="16dp"
         android:paddingVertical="6dp"
-        android:text="Tugas I Pemrograman Mobile I"
+        android:text="Pemrograman Mobile I"
         tools:ignore="HardcodedText"
-        android:textColor="#475569"
+        android:textColor="@color/teks_ketiga"
         android:textSize="12sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"

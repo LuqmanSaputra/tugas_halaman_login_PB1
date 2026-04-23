@@ -7,7 +7,10 @@
     <color name="blue_dark">#2563EB</color>
     <color name="teks_utama">#0F172A</color>
     <color name="teks_kedua">#64748B</color>
+    <color name="teks_ketiga">#475569</color>
+    <color name="teks_hint">#455A64</color>
     <color name="input_bg">#F8FAFC</color>
     <color name="input_stroke">#E2E8F0</color>
     <color name="ripple_effect">#40FFFFFF</color>
+    <color name="red_logout">#EF4444</color>
 </resources>
